@@ -67,7 +67,7 @@ async function monter(el,o0){
  let bcl=0,der=0,fps=0;function boucle(){bcl=requestAnimationFrame(tour)}
  function tour(t){bcl=0;if(el.hidden||!W)return;if(sale){sale=false;trace()}
   if(!move&&t-tt>140){tt=t;charge()}
-  if(t-der>31||move){der=t;const c=V[vue].c,s=c.s;gy.setTransform(dpr,0,0,dpr,0,0);gy.clearRect(0,0,W,H);if(force>=1)fps=V[vue].vie.dessine(gy,W,H,W/2-c.x*s,H/2-c.y*s,s,calm?40:t/1000,night,vue==='a'?2.2:4,W<700?2.6:3,vue==='a'?17:15)}
+  if(t-der>31||move){der=t;const c=V[vue].c,s=c.s;gy.setTransform(dpr,0,0,dpr,0,0);gy.clearRect(0,0,W,H);if(force>=1)fps=V[vue].vie.dessine(gy,W,H,W/2-c.x*s,H/2-c.y*s,s,calm?40:t/1000,night,vue==='a'?1.25:3,W<700?2.2:2.4,vue==='a'?12:12)}
   if(!calm||move||sale)boucle()}
  const filtre=()=>{for(const k in V){for(const l of V[k].L)l.off=!montre(l.p)||!!sel&&l.p!==sel;}};
  function taille(){const w=st.clientWidth,h=st.clientHeight;if(!w||w===W&&h===H)return;W=w;H=h;dpr=Math.min(devicePixelRatio||1,2);for(const g of[gx,gy,ge]){g.canvas.width=w*dpr;g.canvas.height=h*dpr}for(const k in V)V[k].c=fit(V[k],V[k].touche?V[k].c:V[k].home());bouge()}
